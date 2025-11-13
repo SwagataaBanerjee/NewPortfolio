@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="cache-control" content="no-cache">
+  <meta http-equiv="expires" content="0">
+  <meta http-equiv="pragma" content="no-cache">
+  <title>PORTFOLIO</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Starfield BG -->
+  <canvas id="starfield"></canvas>
+
+  <!-- Cursor -->
+  <div class="cursor"></div>
+  <div class="cursor-glow"></div>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-ring"></div>
+    <p>Loading...</p>
+  </div>
+
+  <!-- Theme Button -->
+  <button id="themeToggle" class="theme-toggle">⚡</button>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <h2 class="logo">PERSONAL PORTFOLIO<span></span></h2>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div id="hamburger" class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero reveal">
+    <div class="hero-content">
+      <h1 class="title">Hi, I'm <span>SWAGATA BANERJEE</span></h1>
+      <p class="typing"></p>
+
+      <div class="hero-buttons">
+        <a class="btn primary" href="assets/cv.pdf" target="_blank">🗃️ View CV</a>
+        <a class="btn secondary" href="https://github.com/SwagataaBanerjee" target="_blank">🤖 GitHub</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img id="profilePhoto" src="assets/profile.jpg" alt="Profile Photo">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section reveal">
+    <h2 class="section-title">About</h2>
+
+    <div class="about-box">
+      <p>
+        I am Swagata Banerjee, currently pursuing a Master of Computer Applications (MCA) with a background in Bachelor of Computer Applications (BCA). I have a strong interest in programming and web development, with growing expertise in both frontend and backend technologies.
+        Programming Languages: C , C++, Python. I am open to connect with professionals, organizations, and peers in the tech industry to explore opportunities for collaboration, internships, and career growth.
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section reveal">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-box">
+      <div class="skills-grid">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">React</div>
+        <div class="skill">Node.js</div>
+        <div class="skill">MongoDB</div>
+        <div class="skill">UI/UX</div>
+        <div class="skill">Git</div>
+        <div class="skill">Express.js</div>
+        <div class="skill">DOCKER</div>
+        <div class="skill">SQL</div>
+        <div class="skill">C</div>
+        <div class="skill">C++</div>
+        <div class="skill">PYTHON</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section reveal">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-grid">
+
+      <a class="project-link" href="https://example.com/project-one" target="_blank">
+        <div class="project-card tilt">
+          <img src="assets/project1.jpg" alt="Project One">
+          <h3>HFT CONCLAVE</h3>
+        </div>
+      </a>
+
+      <a class="project-link" href="https://example.com/project-two" target="_blank">
+        <div class="project-card tilt">
+          <img src="assets/project2.jpg" alt="Project Two">
+          <h3>LOCATE</h3>
+        </div>
+      </a>
+
+      <a class="project-link" href="https://example.com/project-three" target="_blank">
+        <div class="project-card tilt">
+          <img src="assets/project3.jpg" alt="Project Three">
+          <h3>TRACER</h3>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section reveal">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="contact-buttons">
+      <a class="btn primary" href="mailto:swagatabanerjee63828@gmail.com?subject=Directly from your portfolio">📧 Mail Me</a>
+      <a class="btn secondary" href="https://www.linkedin.com/in/SwagataaBanerjee" target="_blank">🔗 LinkedIn</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    © <span id="year"></span> PHOENIX 🤍 • All Rights Reserved.
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
